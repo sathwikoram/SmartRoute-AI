@@ -1,0 +1,12 @@
+text,actual_category,predicted_category,confidence
+I am seeing unknown charge in my account from your platform.,Billing/Payment,Account Management,0.796
+I want to extend my trial period.,Subscription,Account Management,0.587
+The app shows payment error code 102.,Billing/Payment,Technical Bug,0.576
+Login works on web but not on mobile app.,Login Issue,Technical Bug,0.558
+App login crashes when I enter my credentials.,Login Issue,Technical Bug,0.508
+I need help changing my password.,Account Management,Login Issue,0.457
+"Unable to update profile details, save button not working.",Technical Bug,Account Management,0.388
+Please help me recover my account access.,Account Management,Login Issue,0.335
+Incorrect billing amount shown at checkout.,Billing/Payment,Technical Bug,0.326
+"Two-factor authentication not working, code is rejected.",Login Issue,Account Management,0.262
+Tracking number is invalid or not found.,Delivery,Login Issue,0.211

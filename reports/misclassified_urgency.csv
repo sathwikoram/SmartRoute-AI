@@ -1,0 +1,29 @@
+text,actual_urgency,predicted_urgency,confidence
+"Two-factor authentication not working, code is rejected.",High,Low,0.683
+Subscription features are not working properly.,Medium,Low,0.627
+Refund request rejected without reason.,Medium,High,0.606
+My account is showing wrong name on invoice.,High,Medium,0.58
+I want to update my billing address.,Low,High,0.549
+Please share refund transaction ID.,Low,High,0.547
+I need faster delivery option for my order.,Medium,Low,0.515
+"My refund is deducted as fee, please explain.",Low,High,0.512
+Unable to apply promo code during payment.,Low,Medium,0.504
+How long does refund take for UPI payments?,Medium,High,0.491
+Refund not showing in my bank statement.,Low,High,0.491
+Order not received even though it shows delivered.,High,Low,0.475
+Please cancel auto-renewal immediately.,Low,High,0.466
+Please guide me on how to login to my account.,High,Medium,0.46
+"Unable to update profile details, save button not working.",High,Low,0.454
+Subscription status is incorrect in dashboard.,Low,Medium,0.446
+Wrong delivery address is shown in tracking.,High,Low,0.444
+I want to reactivate my subscription.,Medium,High,0.442
+App login crashes when I enter my credentials.,Low,Medium,0.427
+App keeps logging me out unexpectedly.,High,Medium,0.425
+Unable to apply filter on product list.,Low,High,0.416
+EMI option not working while making payment.,Low,Medium,0.414
+"Delivery is taking too long, please escalate.",High,Low,0.412
+I need urgent refund due to incorrect charge.,High,Medium,0.412
+Please help me recover my account access.,Low,Medium,0.405
+Video not playing in product details.,Medium,Low,0.392
+Promo code section is missing on checkout.,Medium,Low,0.371
+The website is down and inaccessible now.,High,Low,0.361
